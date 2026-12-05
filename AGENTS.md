@@ -14,13 +14,21 @@ Organization defaults that GitHub reads, and the policies they link to:
 
 | Path | What it is |
 | --- | --- |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | The contributor workflow and verification expectations of every repository without its own |
 | [PULL_REQUEST_TEMPLATE.md](PULL_REQUEST_TEMPLATE.md) | The pull request template of every repository without its own |
 | [AI_POLICY.md](AI_POLICY.md) | How the cihai projects treat AI tools, which the template links |
+| [WRITING.md](WRITING.md) | Shared writing, CommonMark, README shape, comment, and commit conventions |
+| [REVIEW.md](REVIEW.md) | Review rules for changes to this `.github` repository |
 | [README.md](README.md) | What the repository is for |
 
 ## Which policy applies
 
-- Documentation, user-facing text, and commit messages: [WRITING.md](WRITING.md)
+- Code and design review for changes in this repository:
+  [REVIEW.md](REVIEW.md)
+- Contributor expectations across repositories without a local guide:
+  [CONTRIBUTING.md](CONTRIBUTING.md)
+- Documentation, user-facing text, comments, and commit messages:
+  [WRITING.md](WRITING.md)
 - Use of AI tools, issues, and pull requests from contributors:
   [AI_POLICY.md](AI_POLICY.md)
 
